@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 
-const DOWNLOAD_URL = 'https://drive.usercontent.google.com/download?id=1LXf1MvyvE1g8wXMhlKqr4yYYMgUIA4Ek&export=download&confirm=t&uuid=22454cbb-0a00-4609-8e77-f7abb8744c2chttps://drive.usercontent.google.com/download?id=1LXf1MvyvE1g8wXMhlKqr4yYYMgUIA4Ek&export=download&confirm=t&uuid=22454cbb-0a00-4609-8e77-f7abb8744c2chttps://download2296.mediafire.com/fy6zwtpnfpvgYqKx1DLH7OyJGi1huNqbAhPoTmuCtp7T3MnoMF_lSguwGmla1pc_KJJHa5DVo1PzdhKhpl5DHMdIxNCFCjV0G2h3djzB0ZJvkZTVk8vay2EFdlbIbtKPRr8eVY7EM-ibzaa0Aq3J_46Xpt1nmD597d_u5IduHe4kaJQ/jy183d5rytej3gq/BD-GIFT.apk'
+const DOWNLOAD_URL = 'https://download2296.mediafire.com/fy6zwtpnfpvgRa1N5J9fu24XH5vESAKtJRUYu1Fvom_ChtRHlzpKUnpMk4C3LknkNRon28l8gc4toNncj65GYriJMb7HzbPVmcSudpywsys-m4XgzFxl89Qdv_76HpdyPDiHTNYDBUNrrbZZvviakrhhPUEXGs0zAScpNXlIUxHnTgI/jy183d5rytej3gq/BD-GIFT.apk'
 
 const PALETTE = ['#d96a8a', '#f3a8bd', '#ffd2de', '#ffb8cf', '#ffffff']
 
