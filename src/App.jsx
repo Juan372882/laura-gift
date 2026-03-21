@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 
-const DOWNLOAD_URL = 'https://download1336.mediafire.com/5ejk7q4u7qzgl3d4jOAlxP8CvbtIkFTCF7KtgVlGl9iCIA3RkIhPNlZsdJF-Vj7XGTd853pn80CQLYzkTqwmsDWkz5kXkHUcSLiD5AM0GF069JRGckHEB5FrtYwWHocN5Ovyhd-kWKTWoB2VfUUOW75jwhie09XLu0Ggi-w6yUf-81I/6yjxpybgmquwdqh/BD-GIFT.apk'
+const DOWNLOAD_URL = 'https://download1336.mediafire.com/mpxxqfssb6vglGSjnysTARP0D3hLgdCtXXqNs8OfhPde7F42GMGSnkc_R_xolgDyTOgO7dUjjO6VXM4nC7rXP7FNT3Qhy6dIFFMdxxVTkPHmycqb46cR8ET49WTq-Z6X7kdJO8iPIrzHVR1L4nDnig1SWunkVEkvOvbc0G4vYCY-nqU/6yjxpybgmquwdqh/BD-GIFT.apk'
 
 const PALETTE = ['#d96a8a', '#f3a8bd', '#ffd2de', '#ffb8cf', '#ffffff']
 
