@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 
-const DOWNLOAD_URL = 'https://drive.usercontent.google.com/download?id=1LXf1MvyvE1g8wXMhlKqr4yYYMgUIA4Ek&export=download&confirm=t&uuid=22454cbb-0a00-4609-8e77-f7abb8744c2c'
+const DOWNLOAD_URL = 'https://drive.usercontent.google.com/download?id=1LXf1MvyvE1g8wXMhlKqr4yYYMgUIA4Ek&export=download&confirm=t&uuid=22454cbb-0a00-4609-8e77-f7abb8744c2chttps://drive.usercontent.google.com/download?id=1LXf1MvyvE1g8wXMhlKqr4yYYMgUIA4Ek&export=download&confirm=t&uuid=22454cbb-0a00-4609-8e77-f7abb8744c2c'
 
 const PALETTE = ['#d96a8a', '#f3a8bd', '#ffd2de', '#ffb8cf', '#ffffff']
 
